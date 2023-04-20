@@ -2,7 +2,7 @@
 
 ***
 
-Door middel van PageSpeed Insights heb ik de website van Apple getest. Ik heb dit gedaan zodat ik kan zien wat de waarden zijn van een website. 2 seconde (of minder) laadtijd is goed voor een snelle website. Zoals op de afbeelding hieronder te zien is staat alles in het groen en zijn de laadtijden rond een seconde.
+Door middel van PageSpeed Insights heb ik de website van Apple getest. Ik heb dit gedaan zodat ik kan zien wat de waarden zijn van een website. 2.5 seconde (of minder) laadtijd is goed voor een snelle website. Zoals op de afbeelding hieronder te zien is staat alles in het groen en zijn de laadtijden rond een seconde.
 
 [Check hier het resultaat van de analyse](https://pagespeed.web.dev/analysis/https-www-apple-com-nl/c2t71my9ye?form_factor=desktop)
 
@@ -13,6 +13,10 @@ Door middel van PageSpeed Insights heb ik de website van Apple getest. Ik heb di
 * **Largest Contentful Paint (LCP)**
 
 "Largest Contentful Paint" (LCP) is een term die wordt gebruikt in de wereld van webontwikkeling en -ontwerp. Het verwijst naar de tijd die het kost voordat het grootste stuk inhoud op een webpagina volledig geladen en weergegeven is voor de gebruiker. 
+
+**Opportunities en Diagnostics**
+
+Apple kan ongebruikt JavaScript verminderen en tekstcompressie inschakelen om hun pagina's sneller te laden.
 
 * **Cumulative Layout Shift (CLS)**
 * **First Contentful Paint (FCP)**
