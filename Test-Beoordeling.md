@@ -27,7 +27,25 @@ _Opportunities en Diagnostics_
 Apple moet grote lay-outverschuivingen en niet-samengestelde animaties vermijden.
 
 * **First Contentful Paint (FCP)**
+
+FCP geeft aan wanneer het eerste stukje inhoud op een webpagina voor de gebruiker zichtbaar wordt nadat hij of zij op een link heeft geklikt of de pagina heeft geladen. Dit kan bijvoorbeeld een tekstblok, een afbeelding of een video zijn. 
+
+_Opportunities en Diagnostics_
+
+Apple kan ervoor zorgen dat de tekst zichtbaar blijft tijdens het laden van webfonts. Ze krijgen ook de melding dat ze het koppelen van kritieke verzoeken moeten vermijden.
+
 * **Speed Index (SI)**
+
+SI is een maatstaf voor de snelheid van het laden van een webpagina die rekening houdt met hoe snel de inhoud van de pagina laadt en weergegeven wordt, en het is belangrijk om deze score te verbeteren om een betere gebruikerservaring te bieden.
+
+_Opportunities en Diagnostics_
+
+Apple heeft een Speed Index van 1.4 seconden. Dit getal staat in het rood en dit kunnen ze dan aanzienlijk groot verbeteren.
+
 * **Total Blocking Time (TBT)**
+
+
+
+_Opportunities en Diagnostics_
 
 
