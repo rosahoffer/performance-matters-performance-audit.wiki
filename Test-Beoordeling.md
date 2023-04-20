@@ -14,7 +14,7 @@ Door middel van PageSpeed Insights heb ik de website van Apple getest. Ik heb di
 
 "Largest Contentful Paint" (LCP) is een term die wordt gebruikt in de wereld van webontwikkeling en -ontwerp. Het verwijst naar de tijd die het kost voordat het grootste stuk inhoud op een webpagina volledig geladen en weergegeven is voor de gebruiker. 
 
-**Opportunities en Diagnostics**
+_Opportunities en Diagnostics_
 
 Apple kan ongebruikt JavaScript verminderen en tekstcompressie inschakelen om hun pagina's sneller te laden.
 
@@ -22,7 +22,7 @@ Apple kan ongebruikt JavaScript verminderen en tekstcompressie inschakelen om hu
 
 CLS gaat over de hoeveelheid elementen op een webpagina verschuiven tijdens het laden en het is belangrijk om een stabiele gebruikerservaring te bieden.
 
-**Opportunities en Diagnostics**
+_Opportunities en Diagnostics_
 
 Apple moet grote lay-outverschuivingen en niet-samengestelde animaties vermijden.
 
