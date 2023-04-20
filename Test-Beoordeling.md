@@ -13,6 +13,7 @@ Door middel van PageSpeed Insights heb ik de website van Apple getest. Ik heb di
 * Largest Contentful Paint (LCP)
 
 **Betekenis**
+"Largest Contentful Paint" (LCP) is een term die wordt gebruikt in de wereld van webontwikkeling en -ontwerp. Het verwijst naar de tijd die het kost voordat het grootste stuk inhoud op een webpagina volledig geladen en weergegeven is voor de gebruiker. 
 
 **Beoordeling**
 
