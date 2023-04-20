@@ -2,3 +2,41 @@
 
 ***
 
+Door middel van PageSpeed Insights heb ik de website van Apple getest. Ik heb dit gedaan zodat ik kan zien wat de waarden zijn van een website. 1 seconde (of minder) laadtijd is goed voor een snelle website. Zoals op de afbeelding hieronder te zien is staat alles in het groen en zijn de laadtijden rond een seconde.
+
+[Check hier het resultaat van de analyse](https://pagespeed.web.dev/analysis/https-www-apple-com-nl/c2t71my9ye?form_factor=desktop)
+
+![Schermafbeelding 2023-04-20 om 15 25 18](https://user-images.githubusercontent.com/112861375/233382569-31ee546e-0b19-4552-9d90-4aa6e12b719f.png)
+
+### De Metrics
+
+* Largest Contentful Paint (LCP)
+
+**Betekenis**
+
+**Beoordeling**
+
+* Cumulative Layout Shift (CLS)
+
+**Betekenis**
+
+**Beoordeling**
+
+* First Contentful Paint (FCP)
+
+**Betekenis**
+
+**Beoordeling**
+
+* Speed Index (SI)
+
+**Betekenis**
+
+**Beoordeling**
+
+* Total Blocking Time (TBT)
+
+**Betekenis**
+
+**Beoordeling**
+
