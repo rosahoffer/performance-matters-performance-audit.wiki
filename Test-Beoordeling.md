@@ -44,8 +44,10 @@ Apple heeft een Speed Index van 1.4 seconden. Dit getal staat in het rood en dit
 
 * **Total Blocking Time (TBT)**
 
-
+TBT is de totale tijd die een pagina nodig heeft om te reageren op de interacties van de gebruiker en het is belangrijk om deze tijd zo kort mogelijk te houden om een betere gebruikerservaring te bieden.
 
 _Opportunities en Diagnostics_
+
+Apple kan buitensporige DOM-grootes en lange hoofd-taken vermijden.
 
 
