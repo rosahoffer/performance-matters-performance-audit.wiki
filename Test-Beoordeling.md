@@ -2,7 +2,7 @@
 
 ***
 
-Door middel van PageSpeed Insights heb ik de website van Apple getest. Ik heb dit gedaan zodat ik kan zien wat de waarden zijn van een website. 2.5 seconde (of minder) laadtijd is goed voor een snelle website. Zoals op de afbeelding hieronder te zien is staat alles in het groen en zijn de laadtijden rond een seconde. Wel kun je zien dat de performance verbeterd kan worden want 82 is te laag voor een groene kleur.
+Door middel van PageSpeed Insights heb ik de website van Apple getest. Ik heb dit gedaan zodat ik kan zien wat de waarden zijn van een website. 2.5 seconde (of minder) laadtijd is goed voor een snelle website. Zoals op de afbeelding hieronder te zien is staat alles in het groen en zijn de laadtijden rond een seconde. Wel kun je zien dat de performance verbeterd kan worden want een score van 82 is te laag voor een groene kleur.
 
 [Check hier het resultaat van de analyse](https://pagespeed.web.dev/analysis/https-www-apple-com-nl/c2t71my9ye?form_factor=desktop)
 
