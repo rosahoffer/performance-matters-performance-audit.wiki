@@ -40,7 +40,7 @@ SI is een maatstaf voor de snelheid van het laden van een webpagina die rekening
 
 _Opportunities en Diagnostics_
 
-Apple heeft een Speed Index van 1.4 seconden. Dit getal staat in het rood en dit kunnen ze dan aanzienlijk groot verbeteren. Door afbeeldingen te verkleinen en plugins of externe codes te vermijden, kan Apple hun SI aanzienlijk verbeteren.
+Apple heeft een Speed Index van 1.4 seconden. Dit getal staat in het rood en dit kunnen ze verbeteren. Door afbeeldingen te verkleinen en plugins of externe codes te vermijden, kan Apple hun SI aanzienlijk verbeteren.
 
 * **Total Blocking Time (TBT)**
 
